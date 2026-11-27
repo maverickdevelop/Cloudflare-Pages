@@ -1,0 +1,7 @@
+{
+  "scripts": {
+    "docs:dev": "vitepress dev Markdow-test",
+    "docs:build": "vitepress build Markdow-test",
+    "docs:preview": "vitepress preview Markdow-test"
+  }
+}
